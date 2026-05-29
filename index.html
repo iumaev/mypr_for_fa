@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Интерактивная викторина</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="page">
+    <section class="quiz-card" id="quiz">
+      <div class="quiz-header">
+        <div>
+          <p class="eyebrow">Quiz Project</p>
+          <h1>Интерактивная викторина</h1>
+        </div>
+        <div class="score-badge">
+          <span id="current-question">1</span>/<span id="total-questions">10</span>
+        </div>
+      </div>
+
+      <div class="progress-wrapper" aria-label="Прогресс прохождения викторины">
+        <div class="progress-bar" id="progress-bar"></div>
+      </div>
+
+      <p class="question" id="question-text">Загрузка вопроса...</p>
+
+      <div class="answers" id="answers"></div>
+
+      <div class="quiz-actions">
+        <button class="secondary-btn" id="restart-btn" type="button">Начать заново</button>
+        <button class="primary-btn" id="next-btn" type="button" disabled>Следующий вопрос</button>
+        <button class="primary-btn hidden" id="result-btn" type="button" disabled>Результаты</button>
+      </div>
+    </section>
+
+    <section class="quiz-card result-screen hidden" id="result-screen">
+      <p class="eyebrow">Финиш</p>
+      <h2>Ваш результат</h2>
+      <div class="result-circle">
+        <span id="final-score">0</span>
+        <small id="final-total">из 10</small>
+      </div>
+      <p class="result-text" id="result-message"></p>
+      <button class="primary-btn" id="restart-result-btn" type="button">Начать заново</button>
+    </section>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
